@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/SumCalculator/static/css/main.a6568f39.css",
+    "main.js": "/SumCalculator/static/js/main.da590fa2.js",
+    "index.html": "/SumCalculator/index.html",
+    "main.a6568f39.css.map": "/SumCalculator/static/css/main.a6568f39.css.map",
+    "main.da590fa2.js.map": "/SumCalculator/static/js/main.da590fa2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a6568f39.css",
+    "static/js/main.da590fa2.js"
+  ]
+}
